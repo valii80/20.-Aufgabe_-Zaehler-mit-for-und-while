@@ -2,6 +2,6 @@
   <Folder Name="/Projektmappenelemente/">
     <File Path=".gitignore" />
   </Folder>
-  <Project Path="20.Aufgabe_Zaehler-mit-vor-und-while/20.Aufgabe_Zaehler_for_1-10.csproj" />
-  <Project Path="20.Aufgabe_Zaehle_while_1-10/20.Aufgabe_Zaehle_while_1-10.csproj" />
+  <Project Path="20.Aufgabe_Zaehler_for_1-10/20.Aufgabe_Zaehler_for_1-10.csproj" Id="4821559e-5110-47e0-a3c2-3afd55dd5857" />
+  <Project Path="20.Aufgabe_Zaehle_while_1-10/20.Aufgabe_Zaehle_while_1-10.csproj" Id="8d5dde5d-6132-4c8f-9841-60d446044fff" />
 </Solution>
